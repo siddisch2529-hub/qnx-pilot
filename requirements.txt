@@ -1,0 +1,5 @@
+typer
+rich
+google-genai
+paramiko
+scp
